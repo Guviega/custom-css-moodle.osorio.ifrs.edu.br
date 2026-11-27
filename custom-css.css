@@ -1,0 +1,81 @@
+/*PASTE THIS IN THE CUSTOM CSS FIELD IN THE MOODLE THEME CONFIG*/
+
+body:has(#page.show-drawer-left) .header-main .navbar-brand{
+    margin-left:315px;
+    transition:.25s;
+}
+
+.header-main .navbar-brand{
+    transition:.25s;
+}
+
+#header.fixed-top {
+  padding: 0;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.header-main {
+  padding: 0;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.login-container {
+  background-color: white;
+  border-radius: 5%;
+  border: 2rem solid white;
+  box-shadow: 0rem 1rem 2rem -0.5rem black;
+}
+
+
+/*CORREÇÕES MODO ESCURO*/
+
+/*Card de login*/
+html[data-bs-theme="dark"] .login-layout-right,
+html[data-bs-theme="dark"] .login-layout-right-content,
+html[data-bs-theme="dark"] #region-main {
+  border-radius: 0px !important;
+  background-color: #121212 !important;
+}
+
+html[data-bs-theme="dark"] #logoimage {
+  background-color: white !important;
+  border: 15px white solid !important;
+  border-radius: 15px !important;
+}
+
+html[data-bs-theme="dark"] .login-container {
+  border: 2rem solid #0e0e11 !important;
+}
+
+/* Corrige as caixas de descrição no modo escuro */
+[data-bs-theme="dark"] #intro .generalbox {
+    background-color: #212529 !important;
+    color: #dee2e6 !important;
+    border-color: #495057 !important;
+}
+
+/* Garante que os elementos internos herdem as cores */
+[data-bs-theme="dark"] #intro .generalbox p,
+[data-bs-theme="dark"] #intro .generalbox li,
+[data-bs-theme="dark"] #intro .generalbox td,
+[data-bs-theme="dark"] #intro .generalbox th {
+    color: inherit;
+}
+
+/* Links */
+[data-bs-theme="dark"] #intro .generalbox a {
+    color: #8bb9fe;
+}
+
+/* Tabela em uma atividade*/
+[data-bs-theme="dark"] #intro .generalbox table {
+    color: #dee2e6;
+    border-color: #495057;
+}
+
+/*Corrige a borda da descrição da atividade*/
+[data-bs-theme="dark"] .activity-details {
+    background-color: #212529 !important;
+}
