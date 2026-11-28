@@ -79,3 +79,6 @@ html[data-bs-theme="dark"] .login-container {
 [data-bs-theme="dark"] .activity-details {
     background-color: #212529 !important;
 }
+[data-bs-theme="dark"] .activity-information {
+    background-color: #121212 !important;
+}
