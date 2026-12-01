@@ -82,3 +82,8 @@ html[data-bs-theme="dark"] .login-container {
 [data-bs-theme="dark"] .activity-information {
     background-color: #121212 !important;
 }
+
+/* LOGO - MODO ESCURO */
+html[data-bs-theme="dark"] .header-main .navbar-brand .logo img {
+    content: url("https://guviega.github.io/custom-css-moodle.osorio.ifrs.edu.br/Logo-Horizontal-BRANCOsemfundo.png");
+}
