@@ -49,6 +49,11 @@ html[data-bs-theme="dark"] .login-container {
   border: 2rem solid #0e0e11 !important;
 }
 
+/*Corrige os cards da lista de cursos*/
+[data-bs-theme=dark] .list-group-item {
+    background-color: #1e1e25 !important;
+}
+
 /* Corrige as caixas de descrição no modo escuro */
 [data-bs-theme="dark"] #intro .generalbox {
     background-color: #212529 !important;
