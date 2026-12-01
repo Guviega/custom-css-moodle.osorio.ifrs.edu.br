@@ -15,6 +15,7 @@ Futuramente, após validação das personalizações, o CSS também será aplica
 ## Arquivo principal
 
 - `custom-css.css` – reúne as regras CSS responsáveis pelas personalizações visuais da plataforma.
+- `Logo-Horizontal-BRANCOsemfundo.png` - Logo branca que será usada no header quando ativado o modo escuro.
 
 ## Objetivo
 
