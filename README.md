@@ -14,8 +14,8 @@ Futuramente, após validação das personalizações, o CSS também será aplica
 
 ## Arquivo principal
 
-- `custom-css.css` – reúne as regras CSS responsáveis pelas personalizações visuais da plataforma.
-- `Logo-Horizontal-BRANCOsemfundo.png` - Logo branca que será usada no header quando ativado o modo escuro.
+- `[custom-css.css](https://guviega.github.io/custom-css-moodle.osorio.ifrs.edu.br/custom-css.css)` – reúne as regras CSS responsáveis pelas personalizações visuais da plataforma.
+- `[Logo-Horizontal-BRANCOsemfundo.png](https://guviega.github.io/custom-css-moodle.osorio.ifrs.edu.br/Logo-Horizontal-BRANCOsemfundo.png)` - Logo branca que será usada no header quando ativado o modo escuro.
 
 ## Objetivo
 
