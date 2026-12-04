@@ -111,3 +111,8 @@ html[data-bs-theme="dark"] .header-main .navbar-brand .logo img {
 [data-bs-theme=dark] .foldertree [role="treeitem"]>p::before {
     filter: invert(1);
 }
+
+/* CORRIGE POST-ITS NOS CURSOS, MANTENDO O CONTEUDO INTERNO INALTERADO NO MODO ESCURO */
+html[data-bs-theme="dark"] div[style*="background-color: #fffbc4"]  {
+    color: var(--bs-gray-700) !important;
+}
