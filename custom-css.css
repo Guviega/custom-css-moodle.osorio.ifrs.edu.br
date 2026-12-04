@@ -101,3 +101,8 @@ html[data-bs-theme="dark"] .header-main .navbar-brand .logo img {
 .courses .coursebox.even {
     background: none;
 }
+
+/* CORRIGE SETAS DE ÁRVORES NOS MATERIAIS DOS CURSOS */
+[data-bs-theme=dark] .foldertree [role="treeitem"]>p::before {
+    filter: invert(1);
+}
