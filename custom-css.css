@@ -1,5 +1,7 @@
 /*PASTE THIS IN THE CUSTOM CSS FIELD IN THE MOODLE THEME CONFIG*/
 
+
+/* LOGO DO HEADER RECUA QUANDO A NAVBAR LATERAL É ABERTA */
 body:has(#page.show-drawer-left) .header-main .navbar-brand {
     margin-left: 315px;
     transition: .25s;
@@ -9,6 +11,7 @@ body:has(#page.show-drawer-left) .header-main .navbar-brand {
     transition: .25s;
 }
 
+/* PADDING DO HEADER */
 #header.fixed-top {
     padding: 0;
     padding-left: 2rem;
@@ -21,6 +24,7 @@ body:has(#page.show-drawer-left) .header-main .navbar-brand {
     padding-right: 2rem;
 }
 
+/* CARD DE LOGIN */
 .login-container {
     background-color: white;
     border-radius: 5%;
